@@ -1,6 +1,11 @@
 import type { AdapterDescriptor } from "./common";
 
-export type MailProvider = "cloudflare-email" | "disabled" | "resend" | "smtp";
+export type MailProvider =
+  | "cloudflare-email"
+  | "disabled"
+  | "resend"
+  | "sequenzy"
+  | "smtp";
 
 export interface MailCapabilities {
   attachments: boolean;
